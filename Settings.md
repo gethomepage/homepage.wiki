@@ -51,7 +51,7 @@ In some proxy configurations, it may be necessary to set the documents base URL.
 base: http://host.local/homepage
 ```
 
-**_The URL must be a full, absolute URL, or it will be ignored_**
+**_The URL must be a full, absolute URL, or it will be ignored by the browser._**
 
 ## Providers
 
