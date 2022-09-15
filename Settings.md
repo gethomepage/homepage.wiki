@@ -62,7 +62,7 @@ You may override the browser language detection by setting your desired language
 language: fr
 ```
 
-*The language should be specified using its [IETF Language Tag (BCP 47)](https://en.wikipedia.org/wiki/IETF_language_tag).*
+Currently supported languages: ca, de, en, es, fr, it, nb-NO, nl, pt, ru, vi, zh-CN, zh-Hant
 
 ## Providers
 
