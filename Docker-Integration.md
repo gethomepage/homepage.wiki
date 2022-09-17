@@ -27,7 +27,7 @@ homepage:
     - /path/to/config:/app/config
     - /var/run/docker.sock:/var/run/docker.sock # This passes your local docker socket to the container
   ports:
-    - 3003:3000
+    - 3000:3000
   restart: unless-stopped
 ```
 
