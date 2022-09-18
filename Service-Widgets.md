@@ -242,6 +242,19 @@ widget:
 ```
 
 
+## NGINX Proxy Manager
+
+Login with the same admin username and password used to access the web UI.
+
+```yaml
+widget:
+  type: npm
+  url: http://npm.host.or.ip
+  username: admin_username
+  password: admin_password
+```
+
+
 ## Speedtest Tracker
 
 No extra configuration is required.
