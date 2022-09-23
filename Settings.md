@@ -102,6 +102,9 @@ You may override the browser language detection by setting your desired language
 language: fr
 ```
 
+Currently supported languages: ca, de, en, es, fr, he, hr, hu, it, nb-NO, nl, pt, ru, sv, vi, zh-CN, zh-Hant
+
+
 ## Link Target
 
 Changes the behaviour of links on the homepage,
@@ -112,7 +115,6 @@ target: _blank # Possible options include _blank, _self, and _top
 
 Use `_blank` to open links in a new tab, `_self` to open links in the same tab, and `_top` to open links in a new window.
 
-Currently supported languages: ca, de, en, es, fr, it, nb-NO, nl, pt, ru, vi, zh-CN, zh-Hant
 
 ## Providers
 
