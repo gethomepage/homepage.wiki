@@ -319,7 +319,7 @@ Use the base URL of the Mastodon instance you'd like to pull stats for.  Does no
 widget:
   type: mastodon
   url: https://mastodon.host.name
-
+```
 
 ## Coin Market Cap
 
