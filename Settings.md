@@ -90,6 +90,32 @@ As an example, this would produce the following layout:
 <img width="1260" alt="Screenshot 2022-09-15 at 8 03 57 PM" src="https://user-images.githubusercontent.com/82196/190466646-8ca94505-0fcf-4964-9687-3a6c7cd3144f.png">
 
 
+## Header Style
+
+There are currently 3 options for header styles, you can see each one below.
+
+<img width="1000" alt="underlined" src="https://user-images.githubusercontent.com/82196/194725622-39ce271c-34e5-414d-be53-62d221811f88.png">
+
+```yaml
+headerStyle: underlined # default style
+```
+
+***
+
+<img width="1000" alt="boxed" src="https://user-images.githubusercontent.com/82196/194725645-abcb8ed9-d017-416f-9e74-cc5642fa982c.png">
+
+```yaml
+headerStyle: boxed
+```
+
+***
+
+<img width="1000" alt="clean" src="https://user-images.githubusercontent.com/82196/194725650-7a86e818-172d-4d0f-9861-5eae7fecb50a.png">
+
+```yaml
+headerStyle: clean
+```
+
 
 ## Base URL
 
