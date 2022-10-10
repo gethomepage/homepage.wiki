@@ -468,7 +468,7 @@ widget:
 
 You can display general connectivity status from your Unifi (Network) Controller. When authenticating you will want to use an account that has at least read privileges.
 
-Allowed fields: `["uptime", "wan", "lan", "wlan"]`.
+Allowed fields: `["uptime", "wan", "lan_users", "wlan_users"]`.
 
 ```yaml
 widget:
