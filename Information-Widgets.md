@@ -117,7 +117,7 @@ You can optionally not pass a `latitude` and `longitude` and the widget will use
 You can display general connectivity status from your Unifi (Network) Controller.  When authenticating you will want to use a local account that has at least read privileges.
 
 ```yaml
-unifi_console:
+- unifi_console:
     url: https://unifi.host.or.ip:port
     username: user
     password: pass
