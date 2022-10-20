@@ -22,7 +22,7 @@ services:
 
 When your Docker instance has been properly configured, this service will be automatically discovered and added to your Homepage.  **You do not need to specify the `server` or `container` values, as they will be automatically inferred.**
 
-## Widets
+## Widgets
 
 You may also configure widgets, along with the standard service entry, again, using dot notation.
 
